@@ -1,0 +1,16 @@
+{
+  "version_code": 13,
+  "version_name": "0.6.2",
+  "apk_url": "https://raw.githubusercontent.com/mosheja-create/sky-spire-updates/main/general/SkySpire-0.6.2-13.apk",
+  "size_bytes": 30550795,
+  "sha256": "87e77f1efe4d4100b7d787c43eb9e1db91aa8cda73d53fe7dff41a57195c1222",
+  "notes": {
+    "he": [
+      "גרסת בדיקה למערכת העדכונים",
+      "אם הגעת לכאן מתוך המשחק, הכל עובד!"
+    ],
+    "en": [
+      "Test build for in-app updates"
+    ]
+  }
+}
