@@ -1,16 +1,19 @@
 {
-  "version_code": 14,
-  "version_name": "0.6.3",
-  "apk_url": "https://raw.githubusercontent.com/mosheja-create/sky-spire-updates/main/general/SkySpire-0.6.3-14.apk",
-  "size_bytes": 30550795,
-  "sha256": "86090297c0eefe2301d686ce3bba6ffda0763cad937b28a8330e53f9dca53476",
+  "version_code": 15,
+  "version_name": "0.6.4",
+  "apk_url": "https://raw.githubusercontent.com/mosheja-create/sky-spire-updates/main/general/SkySpire-0.6.4-15.apk",
+  "size_bytes": 31644327,
+  "sha256": "67c6e080bea5a459e068f76795b7164434c0a65f6fbdc37f2a7d9cdd12c86880",
   "notes": {
     "he": [
-      "גרסת בדיקה למערכת העדכונים",
-      "אם הגעת לכאן מתוך המשחק, הכל עובד!"
+      "פינה בציור החדש",
+      "שלבים 1–3: גגות העיר, רעפים, הגן התלוי",
+      "לחיצה ארוכה ממשיכה לקפוץ"
     ],
     "en": [
-      "Test build for in-app updates"
+      "Pina's new art",
+      "Stages 1-3 with their own look",
+      "Hold to keep jumping"
     ]
   }
 }
