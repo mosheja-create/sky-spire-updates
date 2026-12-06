@@ -14,22 +14,20 @@
     ]
   },
   "pack": {
-    "version_code": 19,
-    "version_name": "0.6.8",
+    "version_code": 20,
+    "version_name": "0.6.9",
     "min_apk_code": 17,
-    "url": "https://raw.githubusercontent.com/mosheja-create/sky-spire-updates/main/general/SkySpire-content-0.6.8-19.pck",
-    "size_bytes": 7249644,
-    "sha256": "68a59c2ba611f490db9c760fa651822c12889b2da095407c88cc45dab4ea7c10",
+    "url": "https://raw.githubusercontent.com/mosheja-create/sky-spire-updates/main/general/SkySpire-content-0.6.9-20.pck",
+    "size_bytes": 7249836,
+    "sha256": "9199b809c699aafc25281a88b14a5e6cef35ac28f2211b2b5a0953e9a1621f4a",
     "notes": {
       "he": [
-        "הקצב עולה בכל שלב",
-        "תנועה וחצים מדויקים יותר",
-        "תיקון: ההשהיה עוצרת באמת"
+        "כל הקשה היא קפיצה",
+        "הקשה באוויר מחכה לנחיתה"
       ],
       "en": [
-        "Speed rises each stage",
-        "More precise movement and arrows",
-        "Fix: pause really pauses"
+        "Every tap is a jump",
+        "A tap in the air waits for the landing"
       ]
     }
   }
