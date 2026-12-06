@@ -1,19 +1,17 @@
 {
-  "version_code": 15,
-  "version_name": "0.6.4",
-  "apk_url": "https://raw.githubusercontent.com/mosheja-create/sky-spire-updates/main/general/SkySpire-0.6.4-15.apk",
-  "size_bytes": 31644327,
-  "sha256": "67c6e080bea5a459e068f76795b7164434c0a65f6fbdc37f2a7d9cdd12c86880",
+  "version_code": 16,
+  "version_name": "0.6.5",
+  "apk_url": "https://raw.githubusercontent.com/mosheja-create/sky-spire-updates/main/general/SkySpire-0.6.5-16.apk",
+  "size_bytes": 31648423,
+  "sha256": "b2f2166aec2960508a5e56af5a17d310ea3a7b682c2c7e45ccc1827c368bbec4",
   "notes": {
     "he": [
-      "פינה בציור החדש",
-      "שלבים 1–3: גגות העיר, רעפים, הגן התלוי",
-      "לחיצה ארוכה ממשיכה לקפוץ"
+      "שלב 4: גן העננים",
+      "שלב 5: בית חרושת לשעונים"
     ],
     "en": [
-      "Pina's new art",
-      "Stages 1-3 with their own look",
-      "Hold to keep jumping"
+      "Stage 4: Cloud Garden",
+      "Stage 5: Clock Factory"
     ]
   }
 }
