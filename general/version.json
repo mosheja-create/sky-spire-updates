@@ -14,20 +14,18 @@
     ]
   },
   "pack": {
-    "version_code": 20,
-    "version_name": "0.6.9",
+    "version_code": 22,
+    "version_name": "0.6.10",
     "min_apk_code": 17,
-    "url": "https://raw.githubusercontent.com/mosheja-create/sky-spire-updates/main/general/SkySpire-content-0.6.9-20.pck",
-    "size_bytes": 7249836,
-    "sha256": "9199b809c699aafc25281a88b14a5e6cef35ac28f2211b2b5a0953e9a1621f4a",
+    "url": "https://raw.githubusercontent.com/mosheja-create/sky-spire-updates/main/general/SkySpire-content-0.6.10-22.pck",
+    "size_bytes": 7250780,
+    "sha256": "6276d78559cb46db470408edf87c14f1b1e797e71f3e67a44fd0dc339e393721",
     "notes": {
       "he": [
-        "כל הקשה היא קפיצה",
-        "הקשה באוויר מחכה לנחיתה"
+        "תיקון: סליידרים של מוזיקה וצלילים זזים במגע"
       ],
       "en": [
-        "Every tap is a jump",
-        "A tap in the air waits for the landing"
+        "Fix: music and sound sliders now work on touch"
       ]
     }
   }
