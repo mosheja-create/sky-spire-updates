@@ -1,32 +1,17 @@
 {
-  "version_code": 17,
-  "version_name": "0.6.6",
-  "apk_url": "https://raw.githubusercontent.com/mosheja-create/sky-spire-updates/main/general/SkySpire-0.6.6-17.apk",
-  "size_bytes": 31627905,
-  "sha256": "eed8f63b7fdbac17bf1a1dfecf2f9fe2cf6b0dc8a453417d931ee05ef67d6c2a",
+  "version_code": 23,
+  "version_name": "0.7.1",
+  "apk_url": "https://raw.githubusercontent.com/mosheja-create/sky-spire-updates/main/general/SkySpire-0.7.1-23.apk",
+  "size_bytes": 33921791,
+  "sha256": "acdb2a424bd73c3ef2b9f64b819f0b7018cf24be11806a9c2348c703d031203c",
   "notes": {
     "he": [
-      "עדכוני תוכן בלי APK חדש",
-      "הורדת עדכונים ברקע (מתג בהגדרות)"
+      "מסך בחירת דמות",
+      "דמויות חדשות: טובי ולונה"
     ],
     "en": [
-      "Content updates without a new APK"
+      "Character select",
+      "New characters: Toby and Luna"
     ]
-  },
-  "pack": {
-    "version_code": 22,
-    "version_name": "0.6.10",
-    "min_apk_code": 17,
-    "url": "https://raw.githubusercontent.com/mosheja-create/sky-spire-updates/main/general/SkySpire-content-0.6.10-22.pck",
-    "size_bytes": 7250780,
-    "sha256": "6276d78559cb46db470408edf87c14f1b1e797e71f3e67a44fd0dc339e393721",
-    "notes": {
-      "he": [
-        "תיקון: סליידרים של מוזיקה וצלילים זזים במגע"
-      ],
-      "en": [
-        "Fix: music and sound sliders now work on touch"
-      ]
-    }
   }
 }
