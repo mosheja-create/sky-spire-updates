@@ -1,17 +1,32 @@
 {
-  "version_code": 16,
-  "version_name": "0.6.5",
-  "apk_url": "https://raw.githubusercontent.com/mosheja-create/sky-spire-updates/main/general/SkySpire-0.6.5-16.apk",
-  "size_bytes": 31648423,
-  "sha256": "b2f2166aec2960508a5e56af5a17d310ea3a7b682c2c7e45ccc1827c368bbec4",
+  "version_code": 17,
+  "version_name": "0.6.6",
+  "apk_url": "https://raw.githubusercontent.com/mosheja-create/sky-spire-updates/main/general/SkySpire-0.6.6-17.apk",
+  "size_bytes": 31627905,
+  "sha256": "eed8f63b7fdbac17bf1a1dfecf2f9fe2cf6b0dc8a453417d931ee05ef67d6c2a",
   "notes": {
     "he": [
-      "שלב 4: גן העננים",
-      "שלב 5: בית חרושת לשעונים"
+      "עדכוני תוכן בלי APK חדש",
+      "הורדת עדכונים ברקע (מתג בהגדרות)"
     ],
     "en": [
-      "Stage 4: Cloud Garden",
-      "Stage 5: Clock Factory"
+      "Content updates without a new APK"
     ]
+  },
+  "pack": {
+    "version_code": 18,
+    "version_name": "0.6.7",
+    "min_apk_code": 17,
+    "url": "https://raw.githubusercontent.com/mosheja-create/sky-spire-updates/main/general/SkySpire-content-0.6.7-18.pck",
+    "size_bytes": 7247028,
+    "sha256": "3c7a04089b74b96e8bca14ccb90aa7149dbdeb8a316fbef544dd009a9e74472a",
+    "notes": {
+      "he": [
+        "עדכון תוכן לבדיקה: אם הגעת לכאן, זה עובד!"
+      ],
+      "en": [
+        "Test content update"
+      ]
+    }
   }
 }
