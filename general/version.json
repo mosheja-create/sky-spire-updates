@@ -1,32 +1,19 @@
 {
   "version_code": 17,
   "version_name": "0.6.6",
-  "apk_url": "https://raw.githubusercontent.com/mosheja-create/sky-spire-updates/main/general/SkySpire-0.6.6-17.apk",
-  "size_bytes": 31627905,
-  "sha256": "eed8f63b7fdbac17bf1a1dfecf2f9fe2cf6b0dc8a453417d931ee05ef67d6c2a",
+  "apk_url": "https://github.com/mosheja-create/sky-spire-updates/releases/download/general-0.6.6-17/SkySpire-0.6.6-17.apk",
+  "size_bytes": 31652678,
+  "sha256": "33e95931a2e7f97af4b15a994f4105f80a5bd2e16a7921ce3dd966e7857e7b56",
   "notes": {
     "he": [
-      "עדכוני תוכן בלי APK חדש",
-      "הורדת עדכונים ברקע (מתג בהגדרות)"
+      "הקצב עולה בכל שלב",
+      "תנועה וחצים מדויקים יותר",
+      "תיקון: ההשהיה עוצרת באמת"
     ],
     "en": [
-      "Content updates without a new APK"
+      "Speed rises each stage",
+      "More precise movement and arrows",
+      "Fix: pause really pauses"
     ]
-  },
-  "pack": {
-    "version_code": 18,
-    "version_name": "0.6.7",
-    "min_apk_code": 17,
-    "url": "https://raw.githubusercontent.com/mosheja-create/sky-spire-updates/main/general/SkySpire-content-0.6.7-18.pck",
-    "size_bytes": 7247028,
-    "sha256": "3c7a04089b74b96e8bca14ccb90aa7149dbdeb8a316fbef544dd009a9e74472a",
-    "notes": {
-      "he": [
-        "עדכון תוכן לבדיקה: אם הגעת לכאן, זה עובד!"
-      ],
-      "en": [
-        "Test content update"
-      ]
-    }
   }
 }
