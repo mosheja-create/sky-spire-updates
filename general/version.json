@@ -14,18 +14,22 @@
     ]
   },
   "pack": {
-    "version_code": 18,
-    "version_name": "0.6.7",
+    "version_code": 19,
+    "version_name": "0.6.8",
     "min_apk_code": 17,
-    "url": "https://raw.githubusercontent.com/mosheja-create/sky-spire-updates/main/general/SkySpire-content-0.6.7-18.pck",
-    "size_bytes": 7247028,
-    "sha256": "3c7a04089b74b96e8bca14ccb90aa7149dbdeb8a316fbef544dd009a9e74472a",
+    "url": "https://raw.githubusercontent.com/mosheja-create/sky-spire-updates/main/general/SkySpire-content-0.6.8-19.pck",
+    "size_bytes": 7249644,
+    "sha256": "68a59c2ba611f490db9c760fa651822c12889b2da095407c88cc45dab4ea7c10",
     "notes": {
       "he": [
-        "עדכון תוכן לבדיקה: אם הגעת לכאן, זה עובד!"
+        "הקצב עולה בכל שלב",
+        "תנועה וחצים מדויקים יותר",
+        "תיקון: ההשהיה עוצרת באמת"
       ],
       "en": [
-        "Test content update"
+        "Speed rises each stage",
+        "More precise movement and arrows",
+        "Fix: pause really pauses"
       ]
     }
   }
